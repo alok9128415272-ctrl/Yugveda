@@ -1,0 +1,10 @@
+build/
+temp/
+tools/
+*.class
+*.war
+.classpath
+.project
+.settings/
+.vscode/
+lib/mysql-connector*.jar
